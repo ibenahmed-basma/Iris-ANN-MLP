@@ -1,0 +1,137 @@
+modele,architecture,effectif,f,init,eta,seed,epochs,batch,opt,sortie,perte,stabilisation,epoque_min_val
+Sigmoid_petit_0.001,4-8-3,90,Sigmoid,petit,0.001,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Sigmoid_petit_0.01,4-8-3,90,Sigmoid,petit,0.01,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Sigmoid_petit_0.1,4-8-3,90,Sigmoid,petit,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_petit_0.5,4-8-3,90,Sigmoid,petit,0.5,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_normal_0.001,4-8-3,90,Sigmoid,normal,0.001,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Sigmoid_normal_0.01,4-8-3,90,Sigmoid,normal,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_normal_0.1,4-8-3,90,Sigmoid,normal,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_normal_0.5,4-8-3,90,Sigmoid,normal,0.5,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_grand_0.001,4-8-3,90,Sigmoid,grand,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_grand_0.01,4-8-3,90,Sigmoid,grand,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_grand_0.1,4-8-3,90,Sigmoid,grand,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_grand_0.5,4-8-3,90,Sigmoid,grand,0.5,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_Xavier_0.001,4-8-3,90,Sigmoid,Xavier,0.001,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Sigmoid_Xavier_0.01,4-8-3,90,Sigmoid,Xavier,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_Xavier_0.1,4-8-3,90,Sigmoid,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_Xavier_0.5,4-8-3,90,Sigmoid,Xavier,0.5,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_He_0.001,4-8-3,90,Sigmoid,He,0.001,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Sigmoid_He_0.01,4-8-3,90,Sigmoid,He,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_He_0.1,4-8-3,90,Sigmoid,He,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_He_0.5,4-8-3,90,Sigmoid,He,0.5,42,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_seed7,4-8-3,90,Sigmoid,Xavier,0.1,7,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_seed21,4-8-3,90,Sigmoid,Xavier,0.1,21,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_seed84,4-8-3,90,Sigmoid,Xavier,0.1,84,200,90,SGD,softmax,entropie catégorielle,,200
+Sigmoid_seed123,4-8-3,90,Sigmoid,Xavier,0.1,123,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_petit_0.001,4-8-3,90,Tanh,petit,0.001,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Tanh_petit_0.01,4-8-3,90,Tanh,petit,0.01,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Tanh_petit_0.1,4-8-3,90,Tanh,petit,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_petit_0.5,4-8-3,90,Tanh,petit,0.5,42,200,90,SGD,softmax,entropie catégorielle,94.0,122
+Tanh_normal_0.001,4-8-3,90,Tanh,normal,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_normal_0.01,4-8-3,90,Tanh,normal,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_normal_0.1,4-8-3,90,Tanh,normal,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_normal_0.5,4-8-3,90,Tanh,normal,0.5,42,200,90,SGD,softmax,entropie catégorielle,118.0,148
+Tanh_grand_0.001,4-8-3,90,Tanh,grand,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_grand_0.01,4-8-3,90,Tanh,grand,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_grand_0.1,4-8-3,90,Tanh,grand,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_grand_0.5,4-8-3,90,Tanh,grand,0.5,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_Xavier_0.001,4-8-3,90,Tanh,Xavier,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_Xavier_0.01,4-8-3,90,Tanh,Xavier,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_Xavier_0.1,4-8-3,90,Tanh,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_Xavier_0.5,4-8-3,90,Tanh,Xavier,0.5,42,200,90,SGD,softmax,entropie catégorielle,109.0,137
+Tanh_He_0.001,4-8-3,90,Tanh,He,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_He_0.01,4-8-3,90,Tanh,He,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_He_0.1,4-8-3,90,Tanh,He,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_He_0.5,4-8-3,90,Tanh,He,0.5,42,200,90,SGD,softmax,entropie catégorielle,128.0,156
+Tanh_seed7,4-8-3,90,Tanh,Xavier,0.1,7,200,90,SGD,softmax,entropie catégorielle,183.0,200
+Tanh_seed21,4-8-3,90,Tanh,Xavier,0.1,21,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_seed84,4-8-3,90,Tanh,Xavier,0.1,84,200,90,SGD,softmax,entropie catégorielle,,200
+Tanh_seed123,4-8-3,90,Tanh,Xavier,0.1,123,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_petit_0.001,4-8-3,90,ReLU,petit,0.001,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+ReLU_petit_0.01,4-8-3,90,ReLU,petit,0.01,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+ReLU_petit_0.1,4-8-3,90,ReLU,petit,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_petit_0.5,4-8-3,90,ReLU,petit,0.5,42,200,90,SGD,softmax,entropie catégorielle,99.0,105
+ReLU_normal_0.001,4-8-3,90,ReLU,normal,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_normal_0.01,4-8-3,90,ReLU,normal,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_normal_0.1,4-8-3,90,ReLU,normal,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_normal_0.5,4-8-3,90,ReLU,normal,0.5,42,200,90,SGD,softmax,entropie catégorielle,110.0,158
+ReLU_grand_0.001,4-8-3,90,ReLU,grand,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_grand_0.01,4-8-3,90,ReLU,grand,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_grand_0.1,4-8-3,90,ReLU,grand,0.1,42,200,90,SGD,softmax,entropie catégorielle,166.0,180
+ReLU_grand_0.5,4-8-3,90,ReLU,grand,0.5,42,200,90,SGD,softmax,entropie catégorielle,,50
+ReLU_Xavier_0.001,4-8-3,90,ReLU,Xavier,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_Xavier_0.01,4-8-3,90,ReLU,Xavier,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_Xavier_0.1,4-8-3,90,ReLU,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_Xavier_0.5,4-8-3,90,ReLU,Xavier,0.5,42,200,90,SGD,softmax,entropie catégorielle,102.0,132
+ReLU_He_0.001,4-8-3,90,ReLU,He,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_He_0.01,4-8-3,90,ReLU,He,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_He_0.1,4-8-3,90,ReLU,He,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_He_0.5,4-8-3,90,ReLU,He,0.5,42,200,90,SGD,softmax,entropie catégorielle,101.0,160
+ReLU_seed7,4-8-3,90,ReLU,Xavier,0.1,7,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_seed21,4-8-3,90,ReLU,Xavier,0.1,21,200,90,SGD,softmax,entropie catégorielle,,200
+ReLU_seed84,4-8-3,90,ReLU,Xavier,0.1,84,200,90,SGD,softmax,entropie catégorielle,152.0,200
+ReLU_seed123,4-8-3,90,ReLU,Xavier,0.1,123,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_petit_0.001,4-8-3,90,Leaky ReLU,petit,0.001,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Leaky ReLU_petit_0.01,4-8-3,90,Leaky ReLU,petit,0.01,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+Leaky ReLU_petit_0.1,4-8-3,90,Leaky ReLU,petit,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_petit_0.5,4-8-3,90,Leaky ReLU,petit,0.5,42,200,90,SGD,softmax,entropie catégorielle,99.0,103
+Leaky ReLU_normal_0.001,4-8-3,90,Leaky ReLU,normal,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_normal_0.01,4-8-3,90,Leaky ReLU,normal,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_normal_0.1,4-8-3,90,Leaky ReLU,normal,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_normal_0.5,4-8-3,90,Leaky ReLU,normal,0.5,42,200,90,SGD,softmax,entropie catégorielle,111.0,161
+Leaky ReLU_grand_0.001,4-8-3,90,Leaky ReLU,grand,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_grand_0.01,4-8-3,90,Leaky ReLU,grand,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_grand_0.1,4-8-3,90,Leaky ReLU,grand,0.1,42,200,90,SGD,softmax,entropie catégorielle,167.0,179
+Leaky ReLU_grand_0.5,4-8-3,90,Leaky ReLU,grand,0.5,42,200,90,SGD,softmax,entropie catégorielle,,50
+Leaky ReLU_Xavier_0.001,4-8-3,90,Leaky ReLU,Xavier,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_Xavier_0.01,4-8-3,90,Leaky ReLU,Xavier,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_Xavier_0.1,4-8-3,90,Leaky ReLU,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_Xavier_0.5,4-8-3,90,Leaky ReLU,Xavier,0.5,42,200,90,SGD,softmax,entropie catégorielle,102.0,132
+Leaky ReLU_He_0.001,4-8-3,90,Leaky ReLU,He,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_He_0.01,4-8-3,90,Leaky ReLU,He,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_He_0.1,4-8-3,90,Leaky ReLU,He,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_He_0.5,4-8-3,90,Leaky ReLU,He,0.5,42,200,90,SGD,softmax,entropie catégorielle,102.0,161
+Leaky ReLU_seed7,4-8-3,90,Leaky ReLU,Xavier,0.1,7,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_seed21,4-8-3,90,Leaky ReLU,Xavier,0.1,21,200,90,SGD,softmax,entropie catégorielle,,200
+Leaky ReLU_seed84,4-8-3,90,Leaky ReLU,Xavier,0.1,84,200,90,SGD,softmax,entropie catégorielle,152.0,200
+Leaky ReLU_seed123,4-8-3,90,Leaky ReLU,Xavier,0.1,123,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_petit_0.001,4-8-3,90,ELU,petit,0.001,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+ELU_petit_0.01,4-8-3,90,ELU,petit,0.01,42,200,90,SGD,softmax,entropie catégorielle,20.0,200
+ELU_petit_0.1,4-8-3,90,ELU,petit,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_petit_0.5,4-8-3,90,ELU,petit,0.5,42,200,90,SGD,softmax,entropie catégorielle,81.0,78
+ELU_normal_0.001,4-8-3,90,ELU,normal,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_normal_0.01,4-8-3,90,ELU,normal,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_normal_0.1,4-8-3,90,ELU,normal,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_normal_0.5,4-8-3,90,ELU,normal,0.5,42,200,90,SGD,softmax,entropie catégorielle,111.0,135
+ELU_grand_0.001,4-8-3,90,ELU,grand,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_grand_0.01,4-8-3,90,ELU,grand,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_grand_0.1,4-8-3,90,ELU,grand,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_grand_0.5,4-8-3,90,ELU,grand,0.5,42,200,90,SGD,softmax,entropie catégorielle,,42
+ELU_Xavier_0.001,4-8-3,90,ELU,Xavier,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_Xavier_0.01,4-8-3,90,ELU,Xavier,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_Xavier_0.1,4-8-3,90,ELU,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_Xavier_0.5,4-8-3,90,ELU,Xavier,0.5,42,200,90,SGD,softmax,entropie catégorielle,100.0,124
+ELU_He_0.001,4-8-3,90,ELU,He,0.001,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_He_0.01,4-8-3,90,ELU,He,0.01,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_He_0.1,4-8-3,90,ELU,He,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+ELU_He_0.5,4-8-3,90,ELU,He,0.5,42,200,90,SGD,softmax,entropie catégorielle,122.0,147
+ELU_seed7,4-8-3,90,ELU,Xavier,0.1,7,200,90,SGD,softmax,entropie catégorielle,178.0,200
+ELU_seed21,4-8-3,90,ELU,Xavier,0.1,21,200,90,SGD,softmax,entropie catégorielle,193.0,200
+ELU_seed84,4-8-3,90,ELU,Xavier,0.1,84,200,90,SGD,softmax,entropie catégorielle,170.0,200
+ELU_seed123,4-8-3,90,ELU,Xavier,0.1,123,200,90,SGD,softmax,entropie catégorielle,,200
+ANN,4-3,90,aucune,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Captures,4-3,90,aucune,W0,0.1,42,200,90,SGD,sigmoïdes,BCE,138.0,200
+Lineaire,4-8-3,90,Lineaire,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Zero,4-8-3,90,Tanh,zero,0.1,42,200,90,SGD,softmax,entropie catégorielle,20.0,0
+Profond,4-8-8-3,90,Tanh,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Etroit,4-2-3,90,Tanh,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Large,4-32-3,90,Tanh,Xavier,0.1,42,200,90,SGD,softmax,entropie catégorielle,,200
+Lot15,4-8-3,90,Tanh,Xavier,0.1,42,200,15,SGD,softmax,entropie catégorielle,95.0,114
+Lot30,4-8-3,90,Tanh,Xavier,0.1,42,200,30,SGD,softmax,entropie catégorielle,151.0,200
+Court,4-8-3,90,Tanh,Xavier,0.1,42,20,90,SGD,softmax,entropie catégorielle,,20
+Long,4-8-3,90,Tanh,Xavier,0.1,42,800,90,SGD,softmax,entropie catégorielle,295.0,687
+Adam,4-8-3,90,Tanh,Xavier,0.01,42,200,90,Adam,softmax,entropie catégorielle,152.0,157
+RMSprop,4-8-3,90,Tanh,Xavier,0.01,42,200,90,RMSprop,softmax,entropie catégorielle,,95
+Sous,4-8-3,90,Sigmoid,petit,0.001,42,10,90,SGD,softmax,entropie catégorielle,,10
+Sur,4-64-64-3,15,Tanh,Xavier,0.01,42,1500,15,Adam,softmax,entropie catégorielle,653.0,2
+Arret,4-64-64-3,15,Tanh,Xavier,0.01,42,2,15,Adam,softmax,entropie catégorielle,,2
